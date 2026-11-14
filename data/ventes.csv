@@ -1,0 +1,16 @@
+date,produit,categorie,quantite,prix_unitaire,ville
+2025-01-05,Ordinateur,Informatique,2,750,Paris
+2025-01-06,Souris,Accessoires,10,15,Strasbourg
+2025-01-07,Clavier,Accessoires,5,35,Lyon
+2025-01-08,Ecran,Informatique,3,200,Paris
+2025-01-09,Ordinateur,Informatique,1,750,Lyon
+2025-01-10,Casque,Accessoires,8,45,Strasbourg
+2025-01-11,Ecran,Informatique,4,200,Paris
+2025-01-12,Souris,Accessoires,12,15,Lille
+2025-01-13,Clavier,Accessoires,6,35,Lyon
+2025-01-14,Ordinateur,Informatique,2,750,Strasbourg
+2025-01-15,Casque,Accessoires,5,45,Paris
+2025-01-16,Ecran,Informatique,2,200,Lille
+2025-01-17,Souris,Accessoires,15,15,Lyon
+2025-01-18,Clavier,Accessoires,4,35,Strasbourg
+2025-01-19,Ordinateur,Informatique,3,750,Paris
